@@ -1,0 +1,11 @@
+function counter() {
+    let count=0;
+    return function innner() {
+        count++;
+        console.log(count);
+    }
+}
+let result=counter();
+result();
+result();
+result();
