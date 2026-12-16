@@ -1,0 +1,8 @@
+let student = {
+    name: "Rasmitha",
+    age: 20,
+    course: "React"
+};
+let {name,age,course}=student;
+console.log(name);
+console.log(course);
