@@ -1,0 +1,17 @@
+async function getStudentDetails() {
+    let detail=await Promise.all(
+        [
+            name="Rasmitha",
+            marks=85,
+            attendence=90
+        ]
+    )
+    console.log(detail[0]);
+    let total=detail[1]+detail[2];
+    console.log(total);
+    let avg=total/2;
+    console.log(avg);
+    let result=avg>=90?"excellent":"good";
+        console.log(result);
+}
+ getStudentDetails();
